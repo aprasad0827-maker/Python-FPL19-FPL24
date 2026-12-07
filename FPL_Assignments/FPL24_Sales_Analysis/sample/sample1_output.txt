@@ -1,0 +1,5 @@
+Total Revenue: 133.00
+Top Product: Book 50.00
+Category Revenue:
+Home: 48.00
+Stationery: 85.00

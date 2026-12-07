@@ -1,0 +1,5 @@
+Maximum: 5
+Minimum: 1
+Mean: 3.00
+Elements at indices 1, 3, 5, ...: [2 4]
+After adding 5: [ 6  7  8  9 10]

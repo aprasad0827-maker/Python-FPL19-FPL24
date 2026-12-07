@@ -1,0 +1,4 @@
+Missing Values Filled: 2
+Category Averages:
+A: 10.00
+B: 30.00
